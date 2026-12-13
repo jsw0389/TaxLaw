@@ -4675,7 +4675,7 @@
    "2104939": 3,
    "210496": 3,
    "21050": 3,
-   "2105065": 2,
+   "2105065": 3,
    "210514": 3,
    "210532": 3,
    "210536": 3,
@@ -15471,49 +15471,49 @@
  },
  "scan": {
   "조세심판원": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 1415,
+   "page": 1,
    "pages": 1414,
    "per": 100,
    "total": 141382
   },
   "판례": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 1759,
+   "page": 1,
    "pages": 1758,
    "per": 100,
    "total": 175726
   },
   "해석_국세청": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 1367,
+   "page": 1,
    "pages": 1366,
    "per": 100,
    "total": 136592
   },
   "해석_기재부": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 25,
+   "page": 1,
    "pages": 24,
    "per": 100,
    "total": 2334
   },
   "해석_법제처": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 91,
+   "page": 1,
    "pages": 90,
    "per": 100,
    "total": 8927
   },
   "해석_행안부": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 43,
+   "page": 1,
    "pages": 42,
    "per": 100,
    "total": 4184
@@ -15523,9 +15523,9 @@
    "page": 1
   },
   "헌재결정례": {
-   "complete": true,
+   "complete": false,
    "full_done": "20261111",
-   "page": 389,
+   "page": 1,
    "pages": 388,
    "per": 100,
    "total": 38760
